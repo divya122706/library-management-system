@@ -2,6 +2,11 @@
 
 Desktop app for librarians: books, members, borrowing/returns, dashboard and CSV-exportable reports.
 
+## Screenshots
+![Dashboard](screenshots/dashboard.png)
+![Books](screenshots/books.png)
+![Users](screenshots/users.png)
+
 ## Project structure
 ```
 main.py            entry point (python main.py)
