@@ -1,0 +1,2 @@
+mysql-connector-python>=8.0
+# Optional (only if you later add book-cover images): Pillow>=10.0
